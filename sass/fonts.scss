@@ -29,3 +29,19 @@
   src: url("fonts/SpaceGrotesk/SpaceGrotesk-Bold.ttf"), local("ttf");
   font-display: swap;
 }
+
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("fonts/NotoSans/NotoSans-Regular.ttf"), local("ttf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 700;
+  src: url("fonts/NotoSans/NotoSans-Bold.ttf"), local("ttf");
+  font-display: swap;
+}
